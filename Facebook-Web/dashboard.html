@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h1>facebook</h1>
+
+    <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#activity">Activity</a>
+        <a href="#settings">Settings</a>
+    </nav>
+
+    <div class="user-info">
+        <span>John Doe</span>
+    </div>
+</header>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <div class="profile">
+            <div class="profile-circle">JD</div>
+            <h2>John Doe</h2>
+            <p>Facebook User</p>
+        </div>
+
+        <nav class="side-nav">
+            <a href="index.html">🏠 News Feed</a>
+            <a href="#dashboard">📊 Dashboard</a>
+            <a href="#friends">👥 Friends</a>
+            <a href="#messages">💬 Messages</a>
+            <a href="#groups">👨‍👩‍👧 Groups</a>
+            <a href="#settings">⚙ Settings</a>
+        </nav>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+
+        <section class="welcome-section">
+            <h2>Welcome to Your Dashboard!</h2>
+            <p>Stay connected and manage your Facebook activities.</p>
+        </section>
+
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <h3>Total Friends</h3>
+                <p class="number">250</p>
+                <span>Your Facebook connections</span>
+            </article>
+
+            <article class="stat-card">
+                <h3>Total Posts</h3>
+                <p class="number">48</p>
+                <span>Posts shared by you</span>
+            </article>
+
+            <article class="stat-card">
+                <h3>Messages</h3>
+                <p class="number">36</p>
+                <span>Messages received</span>
+            </article>
+
+            <article class="stat-card">
+                <h3>Notifications</h3>
+                <p class="number">12</p>
+                <span>New notifications</span>
+            </article>
+
+        </section>
+
+        <div class="content-grid">
+
+            <section class="activity-card" id="activity">
+                <h2>Recent Activity</h2>
+
+                <article class="activity-item">
+                    <h3>New Post</h3>
+                    <p>You shared a new post with your friends.</p>
+                    <small>Today</small>
+                </article>
+
+                <article class="activity-item">
+                    <h3>Profile Updated</h3>
+                    <p>Your profile information was updated.</p>
+                    <small>Yesterday</small>
+                </article>
+
+                <article class="activity-item">
+                    <h3>New Friend</h3>
+                    <p>You connected with Sarah Smith.</p>
+                    <small>2 days ago</small>
+                </article>
+            </section>
+
+            <section class="friends-card" id="friends">
+                <h2>Friends Overview</h2>
+
+                <div class="friend">
+                    <div class="friend-avatar">S</div>
+                    <div>
+                        <h3>Sarah Smith</h3>
+                        <p>Online</p>
+                    </div>
+                </div>
+
+                <div class="friend">
+                    <div class="friend-avatar">A</div>
+                    <div>
+                        <h3>Alex Johnson</h3>
+                        <p>Online</p>
+                    </div>
+                </div>
+
+                <div class="friend">
+                    <div class="friend-avatar">D</div>
+                    <div>
+                        <h3>David Wilson</h3>
+                        <p>Offline</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="messages-card" id="messages">
+                <h2>Recent Messages</h2>
+
+                <article class="message">
+                    <h3>Sarah Smith</h3>
+                    <p>Hey! How are you doing?</p>
+                </article>
+
+                <article class="message">
+                    <h3>Alex Johnson</h3>
+                    <p>Are you joining the group?</p>
+                </article>
+
+                <article class="message">
+                    <h3>David Wilson</h3>
+                    <p>Let's catch up soon!</p>
+                </article>
+            </section>
+
+            <section class="notification-card" id="groups">
+                <h2>Notifications</h2>
+
+                <div class="notification">
+                    <p>🔔 Sarah liked your recent post.</p>
+                </div>
+
+                <div class="notification">
+                    <p>🔔 You have 3 new friend requests.</p>
+                </div>
+
+                <div class="notification">
+                    <p>🔔 Alex commented on your photo.</p>
+                </div>
+            </section>
+
+            <section class="settings-card" id="settings">
+                <h2>Account Summary</h2>
+                <p><strong>Username:</strong> John Doe</p>
+                <p><strong>Account Type:</strong> Personal</p>
+                <p><strong>Status:</strong> Active</p>
+                <p><strong>Member Since:</strong> 2024</p>
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<footer class="footer">
+    <p>Facebook Dashboard | 2026</p>
+</footer>
+
+</body>
+</html>

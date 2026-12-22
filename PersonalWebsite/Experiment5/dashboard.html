@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="dashboard-header">
+    <h1>My Dashboard</h1>
+
+    <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="#overview">Overview</a>
+        <a href="#projects">Projects</a>
+        <a href="#updates">Updates</a>
+    </nav>
+
+    <div class="user-info">
+        <span>Welcome, User!</span>
+    </div>
+</header>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <h2>Menu</h2>
+
+        <nav class="side-nav">
+            <a href="index.html">🏠 Home</a>
+            <a href="#overview">📊 Overview</a>
+            <a href="#projects">📁 My Projects</a>
+            <a href="#activity">📈 Activity</a>
+            <a href="#notifications">🔔 Notifications</a>
+            <a href="#updates">📝 Recent Updates</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <section class="welcome-section">
+            <h2>Welcome to Your Dashboard!</h2>
+            <p>Manage your profile, projects and activities in one place.</p>
+        </section>
+
+        <section class="stats-grid" id="overview">
+
+            <article class="stat-card">
+                <h3>Total Projects</h3>
+                <p class="stat-number">08</p>
+                <span>Projects completed and ongoing</span>
+            </article>
+
+            <article class="stat-card">
+                <h3>Tasks Completed</h3>
+                <p class="stat-number">24</p>
+                <span>Successfully completed tasks</span>
+            </article>
+
+            <article class="stat-card">
+                <h3>Hours Learned</h3>
+                <p class="stat-number">120</p>
+                <span>Learning and development</span>
+            </article>
+
+            <article class="stat-card">
+                <h3>New Updates</h3>
+                <p class="stat-number">05</p>
+                <span>Recent notifications</span>
+            </article>
+
+        </section>
+
+        <div class="content-grid">
+
+            <section class="profile-card">
+                <h2>Profile Summary</h2>
+
+                <div class="profile-avatar">U</div>
+
+                <h3>Your Name</h3>
+                <p>Computer Science Student</p>
+                <p>Interested in AI, Machine Learning and Web Development.</p>
+
+                <a href="index.html">View My Website</a>
+            </section>
+
+            <section class="activity-card" id="activity">
+                <h2>Activity Overview</h2>
+
+                <div class="activity-item">
+                    <span>Web Development</span>
+                    <div class="progress-bar">
+                        <div class="progress progress-one"></div>
+                    </div>
+                    <span>80%</span>
+                </div>
+
+                <div class="activity-item">
+                    <span>Machine Learning</span>
+                    <div class="progress-bar">
+                        <div class="progress progress-two"></div>
+                    </div>
+                    <span>65%</span>
+                </div>
+
+                <div class="activity-item">
+                    <span>Programming</span>
+                    <div class="progress-bar">
+                        <div class="progress progress-three"></div>
+                    </div>
+                    <span>90%</span>
+                </div>
+            </section>
+
+            <section class="projects-card" id="projects">
+                <h2>My Projects</h2>
+
+                <article class="project">
+                    <h3>AI-Based Project</h3>
+                    <p>Working on an artificial intelligence project.</p>
+                    <span class="status ongoing">Ongoing</span>
+                </article>
+
+                <article class="project">
+                    <h3>Personal Website</h3>
+                    <p>Created a responsive personal website using HTML and CSS.</p>
+                    <span class="status completed">Completed</span>
+                </article>
+
+                <article class="project">
+                    <h3>Machine Learning</h3>
+                    <p>Exploring machine learning algorithms and datasets.</p>
+                    <span class="status ongoing">Ongoing</span>
+                </article>
+            </section>
+
+            <section class="notification-card" id="notifications">
+                <h2>Notifications</h2>
+
+                <div class="notification">
+                    <p>📌 Your personal website has been updated.</p>
+                </div>
+
+                <div class="notification">
+                    <p>📌 A new project has been added.</p>
+                </div>
+
+                <div class="notification">
+                    <p>📌 You have completed a learning task.</p>
+                </div>
+            </section>
+
+            <section class="updates-card" id="updates">
+                <h2>Recent Updates</h2>
+
+                <article>
+                    <h3>Website Development</h3>
+                    <p>Completed the responsive design of the personal website.</p>
+                    <small>Recently</small>
+                </article>
+
+                <article>
+                    <h3>New Learning Goal</h3>
+                    <p>Started learning advanced CSS concepts.</p>
+                    <small>Recently</small>
+                </article>
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<footer class="dashboard-footer">
+    <p>My Personal Website | Dashboard | 2026</p>
+</footer>
+
+</body>
+</html>

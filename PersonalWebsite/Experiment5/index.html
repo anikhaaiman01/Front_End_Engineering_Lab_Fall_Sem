@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <h1>My Personal Website</h1>
+    <nav class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#profile">Profile</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#posts">Posts</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="container" id="home">
+
+    <aside class="left-sidebar">
+        <h2>Navigation</h2>
+        <ul>
+            <li><a href="#profile">My Profile</a></li>
+            <li><a href="#posts">My Posts</a></li>
+            <li><a href="#interests">My Interests</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#contact">Contact Me</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+
+        <section class="profile" id="profile">
+            <h2>My Profile</h2>
+            <img src="https://via.placeholder.com/120" alt="Profile picture">
+            <h3>Your Name</h3>
+            <p>Computer Science Student</p>
+            <p>Interested in Artificial Intelligence, Machine Learning and Web Development.</p>
+        </section>
+
+        <section id="posts">
+            <h2>My Posts</h2>
+            <article class="post">
+                <h3>My First Post</h3>
+                <p>Welcome to my personal website! This is where I share updates and experiences.</p>
+            </article>
+            <article class="post">
+                <h3>My Interests</h3>
+                <p>I enjoy learning about technology, programming and creating projects.</p>
+            </article>
+        </section>
+
+        <section id="interests">
+            <h2>My Interests</h2>
+            <ul>
+                <li>Artificial Intelligence</li>
+                <li>Machine Learning</li>
+                <li>Web Development</li>
+                <li>Robotics</li>
+            </ul>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a student who enjoys exploring technology and building practical projects.</p>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Get to Know Me / Connect With Me</h2>
+            <form>
+                <fieldset>
+                    <legend>Personal Details</legend>
+                    <label for="p-name">Full Name:</label>
+                    <input type="text" id="p-name" name="name" required>
+
+                    <label for="p-dob">Date of Birth:</label>
+                    <input type="date" id="p-dob" name="dob">
+
+                    <label>Gender:</label>
+                    <div class="choice-group">
+                        <label><input type="radio" name="gender" value="Male"> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                        <label><input type="radio" name="gender" value="Other"> Other</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    <label for="p-email">Email Address:</label>
+                    <input type="email" id="p-email" name="email" required>
+
+                    <label for="p-phone">Phone Number:</label>
+                    <input type="tel" id="p-phone" name="phone">
+
+                    <label for="p-city">City:</label>
+                    <input type="text" id="p-city" name="city">
+
+                    <label for="p-address">Address:</label>
+                    <textarea id="p-address" name="address"></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Academic / Professional Details</legend>
+                    <label for="p-institution">Institution / Organization:</label>
+                    <input type="text" id="p-institution" name="institution">
+
+                    <label for="p-study">Area of Study:</label>
+                    <input type="text" id="p-study" name="study">
+
+                    <label for="p-qualification">Current Qualification:</label>
+                    <select id="p-qualification" name="qualification">
+                        <option value="">Select Qualification</option>
+                        <option>School Student</option>
+                        <option>Undergraduate</option>
+                        <option>Postgraduate</option>
+                        <option>Working Professional</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Interests</legend>
+                    <div class="choice-group">
+                        <label><input type="checkbox" name="interests" value="Technology"> Technology</label>
+                        <label><input type="checkbox" name="interests" value="Sports"> Sports</label>
+                        <label><input type="checkbox" name="interests" value="Music"> Music</label>
+                        <label><input type="checkbox" name="interests" value="Reading"> Reading</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Purpose of Contact</legend>
+                    <label for="p-purpose">Select Purpose:</label>
+                    <select id="p-purpose" name="purpose">
+                        <option value="">Select an option</option>
+                        <option>Collaboration</option>
+                        <option>Project Discussion</option>
+                        <option>Networking</option>
+                        <option>General Enquiry</option>
+                    </select>
+
+                    <label for="p-message">Message:</label>
+                    <textarea id="p-message" name="message"></textarea>
+                </fieldset>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+
+    </main>
+
+    <aside class="right-sidebar">
+        <section>
+            <h2>About Me</h2>
+            <p>Computer Science Student</p>
+            <p>Learning and building new things.</p>
+        </section>
+        <section>
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#posts">Recent Posts</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </section>
+    </aside>
+
+</div>
+
+<footer class="site-footer">
+    <p>My Personal Website | 2026</p>
+</footer>
+
+</body>
+</html>

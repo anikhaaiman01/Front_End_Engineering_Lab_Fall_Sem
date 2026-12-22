@@ -1,0 +1,283 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef3f7;
+    color: #333;
+}
+
+/* Header using Flexbox */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 25px;
+    background-color: #229ed9;
+    color: white;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.top-nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.top-nav a:hover {
+    color: #d9f1ff;
+}
+
+/* Dashboard Layout */
+.dashboard-container {
+    display: flex;
+    min-height: 85vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    padding: 20px;
+    background-color: white;
+    border-right: 1px solid #ddd;
+}
+
+.profile {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.profile-avatar {
+    width: 75px;
+    height: 75px;
+    margin: auto;
+    border-radius: 50%;
+    background-color: #229ed9;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.profile p {
+    color: green;
+}
+
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.side-nav a {
+    text-decoration: none;
+    color: #333;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+.side-nav a:hover {
+    background-color: #e3f4fc;
+    color: #229ed9;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+}
+
+.welcome-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Statistics using CSS Grid */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.stat-card h3 {
+    color: #555;
+    margin-top: 0;
+}
+
+.number {
+    font-size: 30px;
+    font-weight: bold;
+    color: #229ed9;
+    margin: 10px 0;
+}
+
+/* Content Sections using CSS Grid */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.content-grid > section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* Activity */
+.activity-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.activity-item h3 {
+    color: #229ed9;
+    margin-bottom: 5px;
+}
+
+.activity-item small {
+    color: #777;
+}
+
+/* Contacts */
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.contact-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #229ed9;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.contact h3,
+.contact p {
+    margin: 3px 0;
+}
+
+.contact p {
+    color: green;
+    font-size: 13px;
+}
+
+/* Messages */
+.message {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.message h3 {
+    color: #229ed9;
+    margin-bottom: 5px;
+}
+
+/* Notifications */
+.notification {
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #e3f4fc;
+    border-radius: 6px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #229ed9;
+    color: white;
+}
+
+/* Tablet View */
+@media screen and (max-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar {
+        width: 200px;
+    }
+
+    .content-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile View */
+@media screen and (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .top-nav {
+        justify-content: center;
+    }
+
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .side-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-content {
+        padding: 12px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}

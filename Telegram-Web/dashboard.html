@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Telegram</h1>
+
+    <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#activity">Activity</a>
+        <a href="#settings">Settings</a>
+    </nav>
+
+    <div class="user-info">
+        <span>Welcome, User!</span>
+    </div>
+</header>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <div class="profile">
+            <div class="profile-avatar">U</div>
+            <h2>Telegram User</h2>
+            <p>Online</p>
+        </div>
+
+        <nav class="side-nav">
+            <a href="index.html">💬 Chats</a>
+            <a href="#dashboard">📊 Dashboard</a>
+            <a href="#contacts">👥 Contacts</a>
+            <a href="#activity">📈 Activity</a>
+            <a href="#notifications">🔔 Notifications</a>
+            <a href="#settings">⚙ Settings</a>
+        </nav>
+
+    </aside>
+
+    <main class="main-content" id="dashboard">
+
+        <section class="welcome-section">
+            <h2>Welcome to Your Telegram Dashboard!</h2>
+            <p>Manage your conversations, contacts and messaging activities.</p>
+        </section>
+
+        <!-- Statistics Cards -->
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <h3>Total Chats</h3>
+                <p class="number">45</p>
+                <span>Your active conversations</span>
+            </article>
+
+            <article class="stat-card">
+                <h3>Messages Sent</h3>
+                <p class="number">320</p>
+                <span>Messages shared</span>
+            </article>
+
+            <article class="stat-card">
+                <h3>Contacts</h3>
+                <p class="number">120</p>
+                <span>Saved contacts</span>
+            </article>
+
+            <article class="stat-card">
+                <h3>Unread Messages</h3>
+                <p class="number">08</p>
+                <span>Messages waiting</span>
+            </article>
+
+        </section>
+
+        <!-- Dashboard Content -->
+        <div class="content-grid">
+
+            <section class="activity-card" id="activity">
+                <h2>Recent Activity</h2>
+
+                <article class="activity-item">
+                    <h3>New Message</h3>
+                    <p>You received a message from John.</p>
+                    <small>Today</small>
+                </article>
+
+                <article class="activity-item">
+                    <h3>Group Message</h3>
+                    <p>A new message was posted in College Group.</p>
+                    <small>Yesterday</small>
+                </article>
+
+                <article class="activity-item">
+                    <h3>New Contact</h3>
+                    <p>Sarah was added to your contacts.</p>
+                    <small>2 days ago</small>
+                </article>
+            </section>
+
+            <section class="contacts-card" id="contacts">
+                <h2>Recent Contacts</h2>
+
+                <div class="contact">
+                    <div class="contact-avatar">J</div>
+                    <div>
+                        <h3>John</h3>
+                        <p>Online</p>
+                    </div>
+                </div>
+
+                <div class="contact">
+                    <div class="contact-avatar">S</div>
+                    <div>
+                        <h3>Sarah</h3>
+                        <p>Online</p>
+                    </div>
+                </div>
+
+                <div class="contact">
+                    <div class="contact-avatar">A</div>
+                    <div>
+                        <h3>Alex</h3>
+                        <p>Offline</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="messages-card">
+                <h2>Recent Messages</h2>
+
+                <article class="message">
+                    <h3>John</h3>
+                    <p>Hey! How are you?</p>
+                </article>
+
+                <article class="message">
+                    <h3>Sarah</h3>
+                    <p>See you tomorrow!</p>
+                </article>
+
+                <article class="message">
+                    <h3>College Group</h3>
+                    <p>Assignment discussion started.</p>
+                </article>
+            </section>
+
+            <section class="notification-card" id="notifications">
+                <h2>Notifications</h2>
+
+                <div class="notification">
+                    <p>🔔 You received 3 new messages.</p>
+                </div>
+
+                <div class="notification">
+                    <p>🔔 Sarah joined a new group.</p>
+                </div>
+
+                <div class="notification">
+                    <p>🔔 Your profile was viewed.</p>
+                </div>
+            </section>
+
+            <section class="settings-card" id="settings">
+                <h2>Account Summary</h2>
+                <p><strong>Username:</strong> Telegram User</p>
+                <p><strong>Status:</strong> Active</p>
+                <p><strong>Privacy:</strong> Personal Account</p>
+                <p><strong>Member Since:</strong> 2024</p>
+            </section>
+
+        </div>
+
+    </main>
+
+</div>
+
+<footer class="footer">
+    <p>Telegram Dashboard | 2026</p>
+</footer>
+
+</body>
+</html>
